@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "menasim": {
+      "type": "http",
+      "url": "https://api.menaesim.com/connect/mcp/claude"
+    }
+  }
+}
