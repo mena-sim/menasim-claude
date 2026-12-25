@@ -1,0 +1,12 @@
+{
+  "name": "menasim",
+  "displayName": "MenaSIM",
+  "version": "1.0.0",
+  "description": "Find prepaid travel eSIM plans with live prices and a checkout link on menasim.com. No sign-in, and no purchase inside Claude.",
+  "author": {
+    "name": "menaSIM",
+    "url": "https://menasim.com"
+  },
+  "homepage": "https://menasim.com/en/connect",
+  "license": "Proprietary"
+}
