@@ -1,0 +1,11 @@
+Copyright (c) 2026 menaSIM. All rights reserved.
+
+This plugin folder, including its skill, manifest, and documentation, is
+proprietary to menaSIM. You may install and use it with Claude to look up
+published menaSIM travel eSIM plans. You may not copy, modify, publish, or
+redistribute the plugin files except as needed to use the listed plugin.
+
+The remote MCP server at https://api.menaesim.com/connect/mcp/claude is a
+separate hosted service. Use of that service is also subject to the menaSIM
+privacy policy at https://menasim.com/en/privacy and terms at
+https://menasim.com/en/terms.
